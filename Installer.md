@@ -4,7 +4,7 @@ Installer script:
 
 Run the following 
 
-wget https://github.com/OozeSec/OrbitalBeamCannon/blob/stable/init_obc.sh
+wget https://raw.githubusercontent.com/OozeSec/OrbitalBeamCannon/stable/bin/init_obc.sh
 
 bash ./init_obc.sh
 
